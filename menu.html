@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Brew &amp; Banter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="container nav-inner">
+                <a href="index.html" class="brand">
+                    <img src="images/logo.svg" alt="Brew &amp; Banter logo" class="brand-logo">
+                    <span class="brand-name">Brew &amp; Banter</span>
+                </a>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button type="button" id="theme-toggle" class="small-btn">Dark mode</button>
+                    <button type="button" id="menu-toggle" class="small-btn">Menu</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Our Menu</h1>
+                <p class="readable">Coffee, shakes, snacks and full meals. All vegetarian.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Pick a category</h2>
+                <div class="filter-buttons">
+                    <button type="button" class="filter-btn active" value="all">All</button>
+                    <button type="button" class="filter-btn" value="hotcoffee">Hot Coffee</button>
+                    <button type="button" class="filter-btn" value="coldcoffee">Cold Coffee</button>
+                    <button type="button" class="filter-btn" value="shakes">Shakes</button>
+                    <button type="button" class="filter-btn" value="chai">Chai &amp; More</button>
+                    <button type="button" class="filter-btn" value="snacks">Snacks</button>
+                    <button type="button" class="filter-btn" value="chinese">Chinese</button>
+                    <button type="button" class="filter-btn" value="northindian">North Indian</button>
+                    <button type="button" class="filter-btn" value="desserts">Desserts</button>
+                    <button type="button" class="filter-btn" value="combos">Combos</button>
+                </div>
+
+                <div class="card-grid">
+                    <article class="menu-card hotcoffee">
+                        <img src="images/cappuccino.webp" alt="A cup of cappuccino">
+                        <div class="menu-info">
+                            <h3>Cappuccino</h3>
+                            <p>Espresso with steamed milk and soft foam.</p>
+                            <span class="price">₹149</span>
+                        </div>
+                    </article>
+                    <article class="menu-card hotcoffee">
+                        <img src="images/latte.webp" alt="A glass of caffe latte">
+                        <div class="menu-info">
+                            <h3>Caffe Latte</h3>
+                            <p>Smooth espresso with lots of steamed milk.</p>
+                            <span class="price">₹159</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card hotcoffee">
+                        <div class="menu-info">
+                            <h3>Hazelnut Mocha</h3>
+                            <p>Espresso, chocolate and hazelnut with steamed milk.</p>
+                            <span class="price">₹179</span>
+                        </div>
+                    </article>
+                    <article class="menu-card coldcoffee">
+                        <img src="images/cold-coffee.webp" alt="A glass of cold coffee">
+                        <div class="menu-info">
+                            <h3>Classic Cold Coffee</h3>
+                            <p>Chilled, creamy coffee blended with ice.</p>
+                            <span class="price">₹149</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card coldcoffee">
+                        <div class="menu-info">
+                            <h3>Iced Americano</h3>
+                            <p>Espresso over ice and cold water.</p>
+                            <span class="price">₹129</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card coldcoffee">
+                        <div class="menu-info">
+                            <h3>Cold Brew</h3>
+                            <p>Slow-steeped coffee served over ice.</p>
+                            <span class="price">₹169</span>
+                        </div>
+                    </article>
+                    <article class="menu-card shakes">
+                        <img src="images/oreo-shake.webp" alt="A glass of Oreo shake">
+                        <div class="menu-info">
+                            <h3>Oreo Shake</h3>
+                            <p>Thick, chilled and full of cookie crumbs.</p>
+                            <span class="price">₹169</span>
+                        </div>
+                    </article>
+                    <article class="menu-card shakes">
+                        <img src="images/brownie-shake.webp" alt="A glass of chocolate brownie shake">
+                        <div class="menu-info">
+                            <h3>Chocolate Brownie Shake</h3>
+                            <p>Rich chocolate shake blended with brownie pieces.</p>
+                            <span class="price">₹189</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card shakes">
+                        <div class="menu-info">
+                            <h3>Mango Shake</h3>
+                            <p>Fresh, sweet and chilled mango shake.</p>
+                            <span class="price">₹149</span>
+                        </div>
+                    </article>
+                    <article class="menu-card chai">
+                        <img src="images/masala-chai.webp" alt="A cup of masala chai">
+                        <div class="menu-info">
+                            <h3>Masala Chai</h3>
+                            <p>Hot tea brewed with ginger and spices.</p>
+                            <span class="price">₹79</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card chai">
+                        <div class="menu-info">
+                            <h3>Kesar Elaichi Chai</h3>
+                            <p>Tea with saffron and cardamom.</p>
+                            <span class="price">₹99</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card chai">
+                        <div class="menu-info">
+                            <h3>Hot Chocolate</h3>
+                            <p>Warm, thick and chocolatey.</p>
+                            <span class="price">₹159</span>
+                        </div>
+                    </article>
+                    <article class="menu-card snacks">
+                        <img src="images/peri-fries.webp" alt="A bowl of peri peri fries">
+                        <div class="menu-info">
+                            <h3>Peri Peri Fries</h3>
+                            <p>Crispy fries tossed in spicy peri peri masala.</p>
+                            <span class="price">₹139</span>
+                        </div>
+                    </article>
+                    <article class="menu-card snacks">
+                        <img src="images/sandwich.webp" alt="A veg grilled sandwich">
+                        <div class="menu-info">
+                            <h3>Veg Grilled Sandwich</h3>
+                            <p>Grilled bread with fresh veggies and cheese.</p>
+                            <span class="price">₹129</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card snacks">
+                        <div class="menu-info">
+                            <h3>Cheese Corn Garlic Bread</h3>
+                            <p>Garlic bread topped with sweet corn and melted cheese.</p>
+                            <span class="price">₹149</span>
+                        </div>
+                    </article>
+                    <article class="menu-card snacks">
+                        <img src="images/pizza.webp" alt="A margherita pizza">
+                        <div class="menu-info">
+                            <h3>Margherita Pizza</h3>
+                            <p>Classic cheese and tomato pizza.</p>
+                            <span class="price">₹249</span>
+                        </div>
+                    </article>
+                    <article class="menu-card chinese">
+                        <img src="images/hakka-noodles.webp" alt="A plate of veg hakka noodles">
+                        <div class="menu-info">
+                            <h3>Veg Hakka Noodles</h3>
+                            <p>Stir-fried noodles with crunchy vegetables.</p>
+                            <span class="price">₹179</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card chinese">
+                        <div class="menu-info">
+                            <h3>Veg Manchurian (Gravy)</h3>
+                            <p>Vegetable balls in a tangy, spicy gravy.</p>
+                            <span class="price">₹189</span>
+                        </div>
+                    </article>
+                    <article class="menu-card chinese">
+                        <img src="images/chilli-paneer.webp" alt="A plate of dry chilli paneer">
+                        <div class="menu-info">
+                            <h3>Chilli Paneer (Dry)</h3>
+                            <p>Crispy paneer tossed with capsicum and sauces.</p>
+                            <span class="price">₹229</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card chinese">
+                        <div class="menu-info">
+                            <h3>Schezwan Fried Rice</h3>
+                            <p>Fried rice with a spicy schezwan kick.</p>
+                            <span class="price">₹189</span>
+                        </div>
+                    </article>
+                    <article class="menu-card chinese">
+                        <img src="images/momos.webp" alt="A plate of steamed veg momos">
+                        <div class="menu-info">
+                            <h3>Veg Momos (8 pcs)</h3>
+                            <p>Soft steamed momos with spicy red chutney.</p>
+                            <span class="price">₹119</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card chinese">
+                        <div class="menu-info">
+                            <h3>Spring Rolls (6 pcs)</h3>
+                            <p>Crispy rolls filled with vegetables.</p>
+                            <span class="price">₹149</span>
+                        </div>
+                    </article>
+                    <article class="menu-card northindian">
+                        <img src="images/paneer-butter-masala.webp" alt="Paneer butter masala with butter naan">
+                        <div class="menu-info">
+                            <h3>Paneer Butter Masala with Butter Naan</h3>
+                            <p>Creamy tomato gravy with soft paneer cubes.</p>
+                            <span class="price">₹269</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card northindian">
+                        <div class="menu-info">
+                            <h3>Dal Makhani with Jeera Rice</h3>
+                            <p>Slow-cooked black lentils with cumin rice.</p>
+                            <span class="price">₹239</span>
+                        </div>
+                    </article>
+                    <article class="menu-card northindian">
+                        <img src="images/chole-bhature.webp" alt="A plate of chole bhature">
+                        <div class="menu-info">
+                            <h3>Chole Bhature</h3>
+                            <p>Spicy chickpea curry with fluffy fried bhature.</p>
+                            <span class="price">₹169</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card northindian">
+                        <div class="menu-info">
+                            <h3>Rajma Chawal</h3>
+                            <p>Kidney bean curry served with steamed rice.</p>
+                            <span class="price">₹159</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card northindian">
+                        <div class="menu-info">
+                            <h3>Aloo Paratha with Curd</h3>
+                            <p>Stuffed potato paratha with fresh curd.</p>
+                            <span class="price">₹119</span>
+                        </div>
+                    </article>
+                    <article class="menu-card desserts">
+                        <img src="images/brownie.webp" alt="Walnut brownie with ice cream">
+                        <div class="menu-info">
+                            <h3>Walnut Brownie with Ice Cream</h3>
+                            <p>Warm brownie topped with a scoop of vanilla ice cream.</p>
+                            <span class="price">₹189</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card desserts">
+                        <div class="menu-info">
+                            <h3>Nutella Waffle</h3>
+                            <p>Crisp waffle covered in Nutella.</p>
+                            <span class="price">₹199</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card desserts">
+                        <div class="menu-info">
+                            <h3>Blueberry Cheesecake</h3>
+                            <p>Creamy cheesecake with a blueberry topping.</p>
+                            <span class="price">₹219</span>
+                        </div>
+                    </article>
+                    <article class="menu-card combos">
+                        <img src="images/student-combo.webp" alt="A sandwich and a cold coffee on a table">
+                        <div class="menu-info">
+                            <h3>Student Combo</h3>
+                            <p>Veg grilled sandwich and a classic cold coffee.</p>
+                            <span class="price">₹249</span>
+                        </div>
+                    </article>
+                    <article class="menu-card text-card combos">
+                        <div class="menu-info">
+                            <h3>Friends Combo</h3>
+                            <p>Peri peri fries and two shakes to share.</p>
+                            <span class="price">₹449</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-strip">
+            <div class="container">
+                <h2>Hungry yet? Book a table</h2>
+                <p>Tell us the day and time and we will keep a table ready.</p>
+                <a href="contact.html" class="btn btn-dark">Book a table</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Brew &amp; Banter</p>
+                <p>Sip. Study. Hang out.</p>
+                <p>Shop 14, Ground Floor, Near Pitampura Metro Station, Pitampura, Delhi 110034</p>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get in touch</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:serialarjun1234@gmail.com">serialarjun1234@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/arjun_sharma_ajji/">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/in/arjun-sharma-90262a431/">LinkedIn</a></li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pitampura+Metro+Station+Delhi">Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <p class="copyright">© 2026 Brew &amp; Banter. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="contact.html" class="btn btn-main floating-cta">Book a table</a>
+
+    <script src="script.js"></script>
+</body>
+</html>

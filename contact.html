@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Brew &amp; Banter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="container nav-inner">
+                <a href="index.html" class="brand">
+                    <img src="images/logo.svg" alt="Brew &amp; Banter logo" class="brand-logo">
+                    <span class="brand-name">Brew &amp; Banter</span>
+                </a>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button type="button" id="theme-toggle" class="small-btn">Dark mode</button>
+                    <button type="button" id="menu-toggle" class="small-btn">Menu</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Book a Table</h1>
+                <p class="readable">Send us a message and we will get back to you soon.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container two-col">
+                <div class="card">
+                    <h2>Send a message</h2>
+                    <form action="mailto:serialarjun1234@gmail.com" class="contact-form">
+                        <p>I want to:</p>
+                        <div class="radio-row">
+                            <input type="radio" id="option-booking" name="subject" value="Table booking at Brew and Banter" required>
+                            <label for="option-booking">Book a table</label>
+                            <input type="radio" id="option-inquiry" name="subject" value="Inquiry for Brew and Banter" required>
+                            <label for="option-inquiry">Ask a question</label>
+                        </div>
+                        <label for="message">Your message (for bookings, write your name, number of guests, day and time)</label>
+                        <input type="text" id="message" name="body" class="form-input" required minlength="15" maxlength="250">
+                        <button type="submit" class="btn btn-main">Send message</button>
+                    </form>
+                </div>
+
+                <div class="card contact-info">
+                    <h2>Find us</h2>
+                    <p>Shop 14, Ground Floor,<br>Near Pitampura Metro Station,<br>Pitampura, Delhi 110034</p>
+                    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pitampura+Metro+Station+Delhi" class="btn btn-dark">Open in Google Maps</a></p>
+                    <h3>Opening hours</h3>
+                    <p>Monday to Sunday: 10:00 AM to 11:00 PM</p>
+                    <h3>Say hello</h3>
+                    <ul class="hours-list">
+                        <li><a href="mailto:serialarjun1234@gmail.com">serialarjun1234@gmail.com</a></li>
+                        <li><a href="https://www.instagram.com/arjun_sharma_ajji/">Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/in/arjun-sharma-90262a431/">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Brew &amp; Banter</p>
+                <p>Sip. Study. Hang out.</p>
+                <p>Shop 14, Ground Floor, Near Pitampura Metro Station, Pitampura, Delhi 110034</p>
+            </div>
+            <div>
+                <h3>Quick links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get in touch</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:serialarjun1234@gmail.com">serialarjun1234@gmail.com</a></li>
+                    <li><a href="https://www.instagram.com/arjun_sharma_ajji/">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/in/arjun-sharma-90262a431/">LinkedIn</a></li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Pitampura+Metro+Station+Delhi">Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <p class="copyright">© 2026 Brew &amp; Banter. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
